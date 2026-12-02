@@ -10,3 +10,20 @@ sample.txt
 pidkeychecker.lock
 pidkeychecker.owner
 .idea
+
+# Android build outputs, local SDK config, and signing secrets
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/.kotlin/
+android/captures/
+android/.cxx/
+android/.externalNativeBuild/
+android/**/*.iml
+android/**/*.apk
+android/**/*.aab
+android/**/*.keystore
+android/**/*.jks
+android/**/*.hprof
