@@ -1,5 +1,8 @@
 # PID Key Checker — Android Port
 
+[![Download Android APK](https://img.shields.io/badge/Download_APK-v5.1.0_(1.52_MB)-115EA3?style=for-the-badge&logo=android&logoColor=white)](https://github.com/y-ziane/PIDChecker-Android/releases/latest/download/PIDKeyChecker-v5.1.0-android.apk)
+[![All Releases](https://img.shields.io/badge/Releases-android--v5.1.0-292929?style=for-the-badge&logo=github&logoColor=white)](https://github.com/y-ziane/PIDChecker-Android/releases)
+
 > **Android Port Notice:** This repository is a fork of [ja7ad/PIDChecker](https://github.com/ja7ad/PIDChecker) by **Javad (BlackRouter)**, adding a full native **Android (Kotlin + Jetpack Compose)** port in [`android/`](android/) alongside the original Rust desktop / CLI / REST API project.
 
 ## Android App Features
@@ -19,7 +22,8 @@ Built with a Fluent 2 Dark interface matching the desktop application, the Andro
 
 ### Download & Install (Android)
 
-Download the latest signed APK from the **Releases** page and install it on Android 8.0 (API 26) or newer.
+- **[Direct Download: PIDKeyChecker-v5.1.0-android.apk (1.52 MB)](https://github.com/y-ziane/PIDChecker-Android/releases/latest/download/PIDKeyChecker-v5.1.0-android.apk)** — requires Android 8.0 (API 26) or newer.
+- Checksums and release notes are available on the [Releases page](https://github.com/y-ziane/PIDChecker-Android/releases).
 
 ### Build the Android APK from Source
 
